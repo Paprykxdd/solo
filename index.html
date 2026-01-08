@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Graj w Slot Machine PWA offline!">
+    <meta name="theme-color" content="#222">
+    <title>Neon Slots PWA</title>
+    <link rel="manifest" href="manifest.json">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>🎰 NEON SLOTS 🎰</h1>
+    </header>
+
+    <main>
+        <div class="machine-frame">
+            <canvas id="slotCanvas" width="400" height="300"></canvas>
+            
+            <div class="payline"></div> </div>
+
+        <div class="ui-panel">
+            <div class="info-box">
+                <p>KREDYTY: <span id="credits">1000</span></p>
+                <p>WYGRANA: <span id="lastWin">0</span></p>
+            </div>
+            <button id="spinBtn">ZAKRĘĆ (SPACJA)</button>
+        </div>
+        
+        <p class="status" id="statusText">Spróbuj szczęścia!</p>
+    </main>
+
+    <script src="main.js"></script>
+</body>
+</html>
